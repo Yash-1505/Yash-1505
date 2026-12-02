@@ -1,165 +1,83 @@
-<div align="center">
+<h1 align="center">Hello, I'm Yashwanth 👋</h1>
 
-```
-██╗   ██╗ █████╗ ███████╗██╗  ██╗██╗    ██╗ █████╗ ███╗   ██╗████████╗██╗  ██╗
-╚██╗ ██╔╝██╔══██╗██╔════╝██║  ██║██║    ██║██╔══██╗████╗  ██║╚══██╔══╝██║  ██║
- ╚████╔╝ ███████║███████╗███████║██║ █╗ ██║███████║██╔██╗ ██║   ██║   ███████║
-  ╚██╔╝  ██╔══██║╚════██║██╔══██║██║███╗██║██╔══██║██║╚██╗██║   ██║   ██╔══██║
-   ██║   ██║  ██║███████║██║  ██║╚███╔███╔╝██║  ██║██║ ╚████║   ██║   ██║  ██║
-   ╚═╝   ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝╚═╝  ╚═══╝   ╚═╝   ╚═╝  ╚═╝
-```
-
-### `he/him` · B.Tech AI & DS · Parul University · 2024-2028
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=AI+%26+Deep+Learning+Enthusiast+%F0%9F%A7%A0;Full+Stack+Developer+%F0%9F%92%BB;Building+things+that+(hopefully)+work+%F0%9F%98%85;Always+learning%2C+one+cert+at+a+time+%F0%9F%8F%85)](https://git.io/typing-svg)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-yashwanthmarella.me-a855f7?style=for-the-badge&logo=vercel&logoColor=white)](https://www.yashwanthmarella.me)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-itsyashwanth-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/itsyashwanth)
-[![GitHub](https://img.shields.io/badge/GitHub-Yash--1505-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yash-1505)
-[![Instagram](https://img.shields.io/badge/Instagram-@yashwanth.marella-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/yashwanth.marella)
-
-</div>
-
----
-
-## 🧑‍💻 About Me
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/Yash-1505/Yash-1505/main/About_Me_Card.svg" alt="About Me Card" width="900"/>
-</div>
-
----
-
-## 🧠 What I'm Working With
-
-### 🤖 AI / ML / Deep Learning
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-
-### 💻 Full Stack Development
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
-### 🛠️ Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
-
----
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>🎓 studentmind-v1</h3>
-<p>A TypeScript-powered student-focused application. Built with modern web tech to make student life a little less chaotic.</p>
-<p>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/github/stars/Yash-1505/studentmind-v1?style=flat-square&color=a855f7"/>
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=2F86EB&center=true&vCenter=true&width=700&lines=AI+%26+Deep+Learning%2C+leading+with+ML;Full-Stack+when+the+project+needs+it;Currently+building%3A+a+Network+Intrusion+Detection+System;Always+learning+beyond+the+curriculum" alt="Typing SVG" />
 </p>
-<a href="https://github.com/Yash-1505/studentmind-v1">→ View Repo</a>
-</td>
-<td width="50%" valign="top">
-<h3>🗂️ notebooklm-prompt-vault</h3>
-<p>A curated JavaScript vault of prompts for NotebookLM — because great prompts are the real superpower of AI tools.</p>
-<p>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/github/stars/Yash-1505/notebooklm-prompt-vault?style=flat-square&color=a855f7"/>
+
+<p align="center">
+  <a href="https://yashwanthmarella.me">🌐 Portfolio</a> ·
+  <a href="https://linkedin.com/in/yashwanth-marella">💼 LinkedIn</a> ·
+  <a href="https://instagram.com/its.yash.1505">📸 Instagram</a>
 </p>
-<a href="https://github.com/Yash-1505/notebooklm-prompt-vault">→ View Repo</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>🔬 ai-research-pipeline</h3>
-<p>An AI research automation pipeline built with Python — exploring the frontier of intelligent systems.</p>
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/github/stars/Yash-1505/ai-research-pipeline?style=flat-square&color=a855f7"/>
+
+---
+
+### About Me
+
+I'm a B.Tech student in AI & Data Science at Parul University (2024-2028). Alongside, I completed a One Year Diploma in Neural Networks & Deep Learning (CGPA 8.03, First Class with Distinction). I create things from end-to-end (model to deployed product). Looking for an AI/ML Engineer or Data Science internship/full-time role.
+
+I mostly work with AI/ML, but if the project needs it I am willing to take on everything from the frontend to backend to the ML part between them.
+
+### Projects I Am Working On
+
+🔬 **Network IDS** — a research based Intrusion Detection System comparing classical ML and deep learning techniques using some real network traffic benchmark. The IDS has also been optimized for inference and includes a live SOC-analyst dashboard. More to come!
+
+### Skills I Am Working On
+
+**AI / ML / Deep Learning**
+![Python](https://img.shields.io/badge/-Python-black?style=flat-square&logo=python)
+![TensorFlow](https://img.shields.io/badge/-TensorFlow-black?style=flat-square&logo=tensorflow)
+![Keras](https://img.shields.io/badge/-Keras-black?style=flat-square&logo=keras)
+![PyTorch](https://img.shields.io/badge/-PyTorch-black?style=flat-square&logo=pytorch)
+![NumPy](https://img.shields.io/badge/-NumPy-black?style=flat-square&logo=numpy)
+![Pandas](https://img.shields.io/badge/-Pandas-black?style=flat-square&logo=pandas)
+
+**Full Stack Developer**
+![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=flat-square&logo=javascript)
+![TypeScript](https://img.shields.io/badge/-TypeScript-black?style=flat-square&logo=typescript)
+![React](https://img.shields.io/badge/-React-black?style=flat-square&logo=react)
+![Node.js](https://img.shields.io/badge/-Node.js-black?style=flat-square&logo=node.js)
+![Express](https://img.shields.io/badge/-Express-black?style=flat-square&logo=express)
+![FastAPI](https://img.shields.io/badge/-FastAPI-black?style=flat-square&logo=fastapi)
+![MongoDB](https://img.shields.io/badge/-MongoDB-black?style=flat-square&logo=mongodb)
+
+**Tools**
+![Git](https://img.shields.io/badge/-Git-black?style=flat-square&logo=git)
+![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-black?style=flat-square&logo=githubactions)
+![Vercel](https://img.shields.io/badge/-Vercel-black?style=flat-square&logo=vercel)
+![Render](https://img.shields.io/badge/-Render-black?style=flat-square&logo=render)
+![Supabase](https://img.shields.io/badge/-Supabase-black?style=flat-square&logo=supabase)
+
+I constantly learn things out of the curriculum (one certification or project at a time)
+
+### Certifications
+
+| Certificate | Issuer | Year | Verify |
+|---|---|---|---|
+| AWS Academy Graduate — Cloud Foundations | AWS Academy | 2026 | [Credly badge](https://credly.com/go/vh3jEe7X) |
+| AWS Cloud Practitioner Essentials | AWS Training & Certification | 2026 | [Credly profile](https://credly.com/users/yashwanth-marella/badges/credly) |
+| Ethical Hacking & Cybersecurity Workshop | VaultofCodes | 2026 | UID `VOC-RDLTXH` |
+| NPTEL Certification | NPTEL / SWAYAM | 2026 | [E-Certificate](https://nptel.ac.in/noc/E_Certificate/NOC26CS35S258540292204257663) |
+| AI Fluency for Students | Anthropic (Claude) | 2026 | [Verify](https://verify.skilljar.com/c/fcjcka4cdxfv) |
+| Generative AI Fundamentals (7 badges) | Microsoft Learn | 2026 | [MS Learn profile](https://learn.microsoft.com/en-us/users/yashwanthm-9626/) |
+| Statistics 101 | IBM / eTrain | 2026 | [Certificate](https://courses.etrain.skillsnetwork.site/certificates/d8a64e0862134a7c86bebd594e0372a0) |
+| Python for Data Science | IBM / eTrain | 2025 | [Certificate](https://courses.etrain.skillsnetwork.site/certificates/7471e9d87f4246a18b5c0eb52d6fd3a6) |
+| IT Specialist: JavaScript | Certiport | 2025 | [Credly badge](https://www.credly.com/badges/01ce7ddb-adf8-4f00-9412-557f8d13b899) |
+| IT Specialist: HTML & CSS | Certiport | 2025 | [Credly badge](https://www.credly.com/badges/ee79d10c-c66d-40d8-ab00-14f80b82a3ea) |
+
+<sub>All badges: [Credly](https://credly.com/users/yashwanth-marella/badges/credly)</sub>
+
+### GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Yash-1505&show_icons=true&theme=dark&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Yash-1505&theme=dark&hide_border=true" />
 </p>
-<a href="https://github.com/Yash-1505/ai-research-pipeline">→ View Repo</a>
-</td>
-<td width="50%" valign="top">
-<h3>📄 folio</h3>
-<p>A solo-built resume builder web app with Flask and MongoDB — from form to formatted resume, deployed on Vercel.</p>
-<p>
-<img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/github/stars/Yash-1505/folio?style=flat-square&color=a855f7"/>
-</p>
-<a href="https://github.com/Yash-1505/folio">→ View Repo</a>
-</td>
-</tr>
-</table>
+
+### Get in Touch
+
+📧 [yashwanth.marella@zohomail.in](mailto:yashwanth.marella@zohomail.in) · or use the [contact form](https://yashwanthmarella.me) on my portfolio
 
 ---
 
-## 🏅 Certifications
-
-| Certificate | Issuer | Year |
-|---|---|---|
-| 🤖 AI Fluency for Students | Anthropic (Claude) | 2026 |
-| ✨ Generative AI Fundamentals (7 Badges) | Microsoft Learn | 2026 |
-| 📊 Statistics 101 | eTrain (IBM) | 2026 |
-| 🐍 Python for Data Science | eTrain (IBM) | 2025 |
-| 🌐 IT Specialist — JavaScript | Certiport / Pearson VUE | 2025 |
-| 🎨 IT Specialist — HTML & CSS | Certiport / Pearson VUE | 2025 |
-
-<br>
-
-![Anthropic](https://img.shields.io/badge/Anthropic-AI%20for%20Students-a855f7?style=for-the-badge&logoColor=white)
-![MS GenAI](https://img.shields.io/badge/Microsoft-GenAI%20Fundamentals%20L4-258FFA?style=for-the-badge&logo=microsoft&logoColor=white)
-![IBM Statistics](https://img.shields.io/badge/IBM-Statistics%20101-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
-![IBM Python](https://img.shields.io/badge/IBM-Python%20for%20Data%20Science-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
-![ITS JavaScript](https://img.shields.io/badge/ITS-JavaScript%20Certified-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![ITS HTML/CSS](https://img.shields.io/badge/ITS-HTML%2FCSS%20Certified-0077B5?style=for-the-badge&logo=html5&logoColor=white)
-
----
-
-## 📚 Currently Learning
-
-![Deep Learning](https://img.shields.io/badge/Deep%20Learning-Diploma%20Sem%202-a855f7?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Neural Networks](https://img.shields.io/badge/Neural%20Networks-CCEOL%20Parul-7c3aed?style=for-the-badge&logo=keras&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Yash-1505&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080d28&title_color=a855f7&icon_color=818cf8&text_color=e0e7ff)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Yash-1505&theme=tokyonight&hide_border=true&background=080d28&ring=a855f7&fire=818cf8&currStreakLabel=a855f7)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Yash-1505&layout=compact&theme=tokyonight&hide_border=true&bg_color=080d28&title_color=a855f7&text_color=e0e7ff)
-
-</div>
-
----
-
-<div align="center">
-
-### 💬 Let's Connect!
-
-*"Always learning beyond the curriculum — one certification or project at a time."*
-
-[![LinkedIn](https://img.shields.io/badge/Let's_connect_on_LinkedIn!-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/itsyashwanth)
-
-![Wave](https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif) **Thanks for stopping by!**
-
-<sub>Made with 💜 by Yashwanth · <a href="https://itsyashwanth.vercel.app">Portfolio</a> · <a href="https://linkedin.com/in/itsyashwanth">LinkedIn</a> · <a href="https://github.com/Yash-1505">GitHub</a></sub>
-
-</div>
+<p align="center">Made with 💙 by Yashwanth · <a href="https://yashwanthmarella.me">Portfolio</a> · <a href="https://linkedin.com/in/yashwanth-marella">LinkedIn</a></p>
